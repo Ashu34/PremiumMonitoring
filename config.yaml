@@ -1,0 +1,29 @@
+upstox:
+  api_key: ${UPSTOX_API_KEY}
+  api_secret: ${UPSTOX_API_SECRET}
+  redirect_uri: http://127.0.0.1:5000/callback
+
+strategy:
+  otm_strikes: 2            # N strikes out of the money, each side
+  lookback_days: 7          # days used for the reference low
+  trigger_multiple: 2.0     # entry when premium crosses low x this
+  target_multiple: 2.0      # target = entry x this
+  min_premium: 1.0          # ignore options whose low is below this
+  skip_gap: true            # skip if first tick is already above trigger
+
+universe:
+  indices: [NIFTY, BANKNIFTY, MIDCPNIFTY, SENSEX, BANKEX]
+  include_fno_stocks: true
+  exclude: []
+
+market:
+  open: "09:15"
+  close: "15:30"
+
+telegram:
+  enabled: true
+  bot_token: ${TELEGRAM_BOT_TOKEN}
+  chat_id: ${TELEGRAM_CHAT_ID}
+
+database: monitor.db
+history_cache: history_lows.json

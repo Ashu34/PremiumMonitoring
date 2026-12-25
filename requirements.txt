@@ -1,0 +1,9 @@
+upstox-python-sdk
+requests
+pandas
+pyyaml
+python-dotenv
+streamlit
+streamlit-autorefresh
+websocket-client
+protobuf

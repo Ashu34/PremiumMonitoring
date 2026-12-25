@@ -1,0 +1,6 @@
+.env
+.streamlit/secrets.toml
+token.json
+monitor.db
+history_lows.json
+history_lows.json.tmp
